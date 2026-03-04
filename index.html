@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Banking Application</title>
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+<div class="navbar">
+<h2>Banking Application</h2>
+<div class="nav-links">
+<span>ACCOUNT</span>
+<span>PROFILE</span>
+<span>LOGOUT</span>
+</div>
+</div>
+
+<div class="container">
+
+<div class="actions">
+<button onclick="bank.withdraw()">Withdraw</button>
+<button onclick="bank.deposit()">Deposit</button>
+<button onclick="bank.summary()">Summary</button>
+</div>
+
+<div class="account-section">
+<h3>Account Details</h3>
+
+<label>Account Number:</label>
+<input type="text" id="accountNumber" placeholder="Enter account number">
+
+<label>Bank Name:</label>
+<input type="text" id="bankName" placeholder="Enter bank name">
+
+<label>IFSC Code:</label>
+<input type="text" id="ifsc" placeholder="Enter IFSC code">
+
+<label>Amount:</label>
+<input type="number" id="amount" placeholder="Enter amount">
+
+<button onclick="bank.createAccount()">Submit</button>
+</div>
+
+<div id="result"></div>
+
+</div>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
